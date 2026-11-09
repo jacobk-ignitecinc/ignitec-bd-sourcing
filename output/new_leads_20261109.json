@@ -1,0 +1,1094 @@
+[
+  {
+    "id": "RA-eadbc84c14",
+    "source": "Recent Award",
+    "title": "DLH, LLC award at Department of Health and Human Services",
+    "prime": "DLH, LLC",
+    "agency": "Department of Health and Human Services",
+    "subAgency": "Office of the Assistant Secretary for Administration",
+    "value": 198221172.98,
+    "awardId": "HHSP233201500144G",
+    "solicitationNumber": "",
+    "naics": {
+      "code": "541611",
+      "description": "ADMINISTRATIVE MANAGEMENT AND GENERAL MANAGEMENT CONSULTING SERVICES"
+    },
+    "psc": {
+      "code": "R706",
+      "description": "SUPPORT- MANAGEMENT: LOGISTICS SUPPORT"
+    },
+    "popStart": "2015-05-01",
+    "popEnd": "2020-04-30",
+    "posture": "Cold outreach",
+    "tier": "",
+    "lane": "",
+    "gates": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "status": "Tracking",
+    "owner": "",
+    "nextAction": "",
+    "nextActionDate": "",
+    "notes": "IGF::CT::IGF OFFICE OF HEAD START (OHS) MONITORING SYSTEM",
+    "dateAdded": "2026-11-09",
+    "lastTouched": "2026-11-09"
+  },
+  {
+    "id": "RA-0c408b2fcc",
+    "source": "Recent Award",
+    "title": "BIXAL SOLUTIONS INCORPORATED award at Department of Health and Human Services",
+    "prime": "BIXAL SOLUTIONS INCORPORATED",
+    "agency": "Department of Health and Human Services",
+    "subAgency": "Centers for Medicare and Medicaid Services",
+    "value": 52023009.0,
+    "awardId": "75FCMC21F0108",
+    "solicitationNumber": "",
+    "naics": {
+      "code": "541511",
+      "description": "CUSTOM COMPUTER PROGRAMMING SERVICES"
+    },
+    "psc": {
+      "code": "DH01",
+      "description": "IT AND TELECOM - PLATFORM SUPPORT SERVICES: DATABASE, MAINFRAME, MIDDLEWARE (LABOR)"
+    },
+    "popStart": "2021-09-25",
+    "popEnd": "2026-03-24",
+    "posture": "Cold outreach",
+    "tier": "",
+    "lane": "",
+    "gates": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "status": "Tracking",
+    "owner": "",
+    "nextAction": "",
+    "nextActionDate": "",
+    "notes": "ACQUIRE A CONTRACTOR TO SUPPORT CAN ASSIST CMCS WITH THE DESIGN AND IMPLEMENTATION OF DIGITAL SERVICES FOR INTERNAL AND EXTERNAL STAKEHOLDERS, WEBSITES, SYSTEMS, TOOLS, COMPONENTS, AND APPLICATIONS (ALSO KNOWN AS DIGITAL PRODUCTS) WHO CAN PROVIDE/FOL",
+    "dateAdded": "2026-11-09",
+    "lastTouched": "2026-11-09"
+  },
+  {
+    "id": "RA-89152adf06",
+    "source": "Recent Award",
+    "title": "GENERAL DYNAMICS INFORMATION TECHNOLOGY, INC. award at Department of Health and Human Services",
+    "prime": "GENERAL DYNAMICS INFORMATION TECHNOLOGY, INC.",
+    "agency": "Department of Health and Human Services",
+    "subAgency": "National Institutes of Health",
+    "value": 26509467.0,
+    "awardId": "75N97019F00065",
+    "solicitationNumber": "",
+    "naics": {
+      "code": "541512",
+      "description": "COMPUTER SYSTEMS DESIGN SERVICES"
+    },
+    "psc": {
+      "code": "D399",
+      "description": "IT AND TELECOM- OTHER IT AND TELECOMMUNICATIONS"
+    },
+    "popStart": "2019-04-17",
+    "popEnd": "2024-08-31",
+    "posture": "Cold outreach",
+    "tier": "",
+    "lane": "",
+    "gates": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "status": "Tracking",
+    "owner": "",
+    "nextAction": "",
+    "nextActionDate": "",
+    "notes": "19-000604 OMS CLIN 001 - BASE YEAR - (FFP) THE CONTRACTOR SHALL PROVIDE MONITORING, OPERATION AND MAINTENANCE, PROGRAM MANAGEMENT, AND TRANSITION PLANNING IN ACCORDANCE WITH THE PERFORMANCE WORK STATEMENT, POP 4/15/2019 - 4/14/2020",
+    "dateAdded": "2026-11-09",
+    "lastTouched": "2026-11-09"
+  },
+  {
+    "id": "RA-5c0401f1e4",
+    "source": "Recent Award",
+    "title": "BOOZ ALLEN HAMILTON INC award at General Services Administration",
+    "prime": "BOOZ ALLEN HAMILTON INC",
+    "agency": "General Services Administration",
+    "subAgency": "Federal Acquisition Service",
+    "value": 13513986.07,
+    "awardId": "47QFWA20F0024",
+    "solicitationNumber": "",
+    "naics": {
+      "code": "541512",
+      "description": "COMPUTER SYSTEMS DESIGN SERVICES"
+    },
+    "psc": {
+      "code": "R425",
+      "description": "SUPPORT- PROFESSIONAL: ENGINEERING/TECHNICAL"
+    },
+    "popStart": "2020-07-17",
+    "popEnd": "2026-01-16",
+    "posture": "Cold outreach",
+    "tier": "",
+    "lane": "",
+    "gates": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "status": "Tracking",
+    "owner": "",
+    "nextAction": "",
+    "nextActionDate": "",
+    "notes": "PROPULSION LCMP IDE AFLCMC, MISSION SUPPORT FOR LIFECYCLE MANAGEMENT PROCESS, TINKER AFB OK",
+    "dateAdded": "2026-11-09",
+    "lastTouched": "2026-11-09"
+  },
+  {
+    "id": "RA-8c96208dec",
+    "source": "Recent Award",
+    "title": "DLH, LLC award at Department of Health and Human Services",
+    "prime": "DLH, LLC",
+    "agency": "Department of Health and Human Services",
+    "subAgency": "National Institutes of Health",
+    "value": 11380066.29,
+    "awardId": "75N97022F00079",
+    "solicitationNumber": "",
+    "naics": {
+      "code": "541513",
+      "description": "COMPUTER FACILITIES MANAGEMENT SERVICES"
+    },
+    "psc": {
+      "code": "7H20",
+      "description": "IT AND TELECOM - PLATFORM PRODUCTS: DATABASE, MAINFRAME, MIDDLEWARE (HW, PERPETUAL LICENSE SOFTWARE)"
+    },
+    "popStart": "2022-09-01",
+    "popEnd": "2025-03-01",
+    "posture": "Cold outreach",
+    "tier": "",
+    "lane": "",
+    "gates": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "status": "Tracking",
+    "owner": "",
+    "nextAction": "",
+    "nextActionDate": "",
+    "notes": "TO PROCURE OPERATIONS AND MAINTENANCE SUPPORT FOR NIH CLOUD PLATFORMS.",
+    "dateAdded": "2026-11-09",
+    "lastTouched": "2026-11-09"
+  },
+  {
+    "id": "RA-8b2bb0a66a",
+    "source": "Recent Award",
+    "title": "AMIVERO LLC award at General Services Administration",
+    "prime": "AMIVERO LLC",
+    "agency": "General Services Administration",
+    "subAgency": "Federal Acquisition Service",
+    "value": 10391637.68,
+    "awardId": "47QPCA24F0039",
+    "solicitationNumber": "",
+    "naics": {
+      "code": "541511",
+      "description": "CUSTOM COMPUTER PROGRAMMING SERVICES"
+    },
+    "psc": {
+      "code": "DJ01",
+      "description": "IT AND TELECOM - SECURITY AND COMPLIANCE SUPPORT SERVICES (LABOR)"
+    },
+    "popStart": "2024-05-24",
+    "popEnd": "2025-09-23",
+    "posture": "Cold outreach",
+    "tier": "",
+    "lane": "",
+    "gates": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "status": "Tracking",
+    "owner": "",
+    "nextAction": "",
+    "nextActionDate": "",
+    "notes": "LOGINGOV FRAUD OPS SUPPORT",
+    "dateAdded": "2026-11-09",
+    "lastTouched": "2026-11-09"
+  },
+  {
+    "id": "RA-ab0ca8f2fa",
+    "source": "Recent Award",
+    "title": "INTEGRATED DATA SERVICES, LLC award at General Services Administration",
+    "prime": "INTEGRATED DATA SERVICES, LLC",
+    "agency": "General Services Administration",
+    "subAgency": "Federal Acquisition Service",
+    "value": 6996610.0,
+    "awardId": "47QFNA27F0001",
+    "solicitationNumber": "",
+    "naics": {
+      "code": "541511",
+      "description": "CUSTOM COMPUTER PROGRAMMING SERVICES"
+    },
+    "psc": {
+      "code": "DA01",
+      "description": "IT AND TELECOM - BUSINESS APPLICATION/APPLICATION DEVELOPMENT SUPPORT SERVICES (LABOR)"
+    },
+    "popStart": "2026-11-03",
+    "popEnd": "2027-04-29",
+    "posture": "Cold outreach",
+    "tier": "",
+    "lane": "",
+    "gates": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "status": "Tracking",
+    "owner": "",
+    "nextAction": "",
+    "nextActionDate": "",
+    "notes": "ASA ALT HQ  CCAR SOFTWARE AND SUPPORT SERVICES",
+    "dateAdded": "2026-11-09",
+    "lastTouched": "2026-11-09"
+  },
+  {
+    "id": "RA-c89650abfa",
+    "source": "Recent Award",
+    "title": "HIGHRISE CONSULTING INC award at Department of Health and Human Services",
+    "prime": "HIGHRISE CONSULTING INC",
+    "agency": "Department of Health and Human Services",
+    "subAgency": "National Institutes of Health",
+    "value": 4937925.56,
+    "awardId": "75N98027F00001",
+    "solicitationNumber": "",
+    "naics": {
+      "code": "541512",
+      "description": "COMPUTER SYSTEMS DESIGN SERVICES"
+    },
+    "psc": {
+      "code": "DA01",
+      "description": "IT AND TELECOM - BUSINESS APPLICATION/APPLICATION DEVELOPMENT SUPPORT SERVICES (LABOR)"
+    },
+    "popStart": "2026-10-29",
+    "popEnd": "2027-10-28",
+    "posture": "Cold outreach",
+    "tier": "",
+    "lane": "",
+    "gates": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "status": "Tracking",
+    "owner": "",
+    "nextAction": "",
+    "nextActionDate": "",
+    "notes": "ERA GRANTS MANAGEMENT SYSTEMS SUPPORTS SERVICE",
+    "dateAdded": "2026-11-09",
+    "lastTouched": "2026-11-09"
+  },
+  {
+    "id": "RA-87d3d93d75",
+    "source": "Recent Award",
+    "title": "NVE, INC award at General Services Administration",
+    "prime": "NVE, INC",
+    "agency": "General Services Administration",
+    "subAgency": "Public Buildings Service",
+    "value": 4395337.13,
+    "awardId": "47PC5126F0276",
+    "solicitationNumber": "",
+    "naics": {
+      "code": "541611",
+      "description": "ADMINISTRATIVE MANAGEMENT AND GENERAL MANAGEMENT CONSULTING SERVICES"
+    },
+    "psc": {
+      "code": "R499",
+      "description": "SUPPORT- PROFESSIONAL: OTHER"
+    },
+    "popStart": "2026-06-01",
+    "popEnd": "2027-05-31",
+    "posture": "Cold outreach",
+    "tier": "",
+    "lane": "",
+    "gates": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "status": "Tracking",
+    "owner": "",
+    "nextAction": "",
+    "nextActionDate": "",
+    "notes": "LEASE ADMIN SERVICES FOR GSA-LEASED LOCATIONS NATION-WIDE MANAGED FROM THE CONTRACTOR'S HEADQUARTERS IN HERNDON, VA, AND MANAGED BY GSA IN PHILADELPHIA, PA.",
+    "dateAdded": "2026-11-09",
+    "lastTouched": "2026-11-09"
+  },
+  {
+    "id": "RA-2277c27e23",
+    "source": "Recent Award",
+    "title": "INDEX ANALYTICS LLC award at Department of Health and Human Services",
+    "prime": "INDEX ANALYTICS LLC",
+    "agency": "Department of Health and Human Services",
+    "subAgency": "Centers for Medicare and Medicaid Services",
+    "value": 3959184.0,
+    "awardId": "75FCMC24C0018",
+    "solicitationNumber": "",
+    "naics": {
+      "code": "541511",
+      "description": "CUSTOM COMPUTER PROGRAMMING SERVICES"
+    },
+    "psc": {
+      "code": "DA01",
+      "description": "IT AND TELECOM - BUSINESS APPLICATION/APPLICATION DEVELOPMENT SUPPORT SERVICES (LABOR)"
+    },
+    "popStart": "2024-07-15",
+    "popEnd": "2025-07-14",
+    "posture": "Cold outreach",
+    "tier": "",
+    "lane": "",
+    "gates": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "status": "Tracking",
+    "owner": "",
+    "nextAction": "",
+    "nextActionDate": "",
+    "notes": "THE DIVISION OF STATE SYSTEMS (DSS) MEDICAID ENTERPRISE SYSTEMS (MES) SEEKS PROGRAM-WIDE SUPPORT TO ASSIST WITH CONTINUED DESIGN, DEVELOPMENT, AND IMPLEMENTATION OF THE CLOUD-BASED SALESFORCE PLATFORM, MEDICAID ENTERPRISE SYSTEMS HUB (MESH).",
+    "dateAdded": "2026-11-09",
+    "lastTouched": "2026-11-09"
+  },
+  {
+    "id": "RA-528d343114",
+    "source": "Recent Award",
+    "title": "BOOZ ALLEN HAMILTON INC award at Department of Health and Human Services",
+    "prime": "BOOZ ALLEN HAMILTON INC",
+    "agency": "Department of Health and Human Services",
+    "subAgency": "Office of the Assistant Secretary for Administration",
+    "value": 3425788.39,
+    "awardId": "HHSP233201400201W",
+    "solicitationNumber": "",
+    "naics": {
+      "code": "541512",
+      "description": "COMPUTER SYSTEMS DESIGN SERVICES"
+    },
+    "psc": {
+      "code": "D399",
+      "description": "IT AND TELECOM- OTHER IT AND TELECOMMUNICATIONS"
+    },
+    "popStart": "2014-09-30",
+    "popEnd": "2019-09-29",
+    "posture": "Cold outreach",
+    "tier": "",
+    "lane": "",
+    "gates": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "status": "Tracking",
+    "owner": "",
+    "nextAction": "",
+    "nextActionDate": "",
+    "notes": "IGF::OT::IGF IT DATA SYSTEM DEVELOPMENT SERVICES",
+    "dateAdded": "2026-11-09",
+    "lastTouched": "2026-11-09"
+  },
+  {
+    "id": "RA-186e47ae18",
+    "source": "Recent Award",
+    "title": "GUIDEHOUSE LLP award at Department of Health and Human Services",
+    "prime": "GUIDEHOUSE LLP",
+    "agency": "Department of Health and Human Services",
+    "subAgency": "Centers for Disease Control and Prevention",
+    "value": 3239136.67,
+    "awardId": "75D30123F15843",
+    "solicitationNumber": "",
+    "naics": {
+      "code": "541611",
+      "description": "ADMINISTRATIVE MANAGEMENT AND GENERAL MANAGEMENT CONSULTING SERVICES"
+    },
+    "psc": {
+      "code": "R499",
+      "description": "SUPPORT- PROFESSIONAL: OTHER"
+    },
+    "popStart": "2022-12-28",
+    "popEnd": "2027-12-27",
+    "posture": "Cold outreach",
+    "tier": "",
+    "lane": "",
+    "gates": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "status": "Tracking",
+    "owner": "",
+    "nextAction": "",
+    "nextActionDate": "",
+    "notes": "OFR HYPERION BUDGET PLANNING",
+    "dateAdded": "2026-11-09",
+    "lastTouched": "2026-11-09"
+  },
+  {
+    "id": "RA-1a127f777c",
+    "source": "Recent Award",
+    "title": "ZEKAJA, L.L.C award at Department of Health and Human Services",
+    "prime": "ZEKAJA, L.L.C",
+    "agency": "Department of Health and Human Services",
+    "subAgency": "Office of Assistant Secretary for Preparedness and Response",
+    "value": 1522253.4,
+    "awardId": "75A50325C00009",
+    "solicitationNumber": "",
+    "naics": {
+      "code": "541611",
+      "description": "ADMINISTRATIVE MANAGEMENT AND GENERAL MANAGEMENT CONSULTING SERVICES"
+    },
+    "psc": {
+      "code": "R499",
+      "description": "SUPPORT- PROFESSIONAL: OTHER"
+    },
+    "popStart": "2025-05-23",
+    "popEnd": "2027-05-22",
+    "posture": "Cold outreach",
+    "tier": "",
+    "lane": "",
+    "gates": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "status": "Tracking",
+    "owner": "",
+    "nextAction": "",
+    "nextActionDate": "",
+    "notes": "THE PURPOSE OF THIS REQUIREMENT IS TO PROCURE TECHNICAL WRITING SUPPORT FOR THE SNS OFFICE OF LOGISTICS",
+    "dateAdded": "2026-11-09",
+    "lastTouched": "2026-11-09"
+  },
+  {
+    "id": "RA-c509ba77ae",
+    "source": "Recent Award",
+    "title": "GRANT THORNTON LLP award at Department of Health and Human Services",
+    "prime": "GRANT THORNTON LLP",
+    "agency": "Department of Health and Human Services",
+    "subAgency": "Centers for Medicare and Medicaid Services",
+    "value": 1150639.27,
+    "awardId": "75FCMC22F0126",
+    "solicitationNumber": "",
+    "naics": {
+      "code": "541611",
+      "description": "ADMINISTRATIVE MANAGEMENT AND GENERAL MANAGEMENT CONSULTING SERVICES"
+    },
+    "psc": {
+      "code": "R699",
+      "description": "SUPPORT- ADMINISTRATIVE: OTHER"
+    },
+    "popStart": "2022-09-19",
+    "popEnd": "2025-06-13",
+    "posture": "Cold outreach",
+    "tier": "",
+    "lane": "",
+    "gates": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "status": "Tracking",
+    "owner": "",
+    "nextAction": "",
+    "nextActionDate": "",
+    "notes": "CMMI RISK ASSESSMENT & OPERATIONAL ANALYSIS",
+    "dateAdded": "2026-11-09",
+    "lastTouched": "2026-11-09"
+  },
+  {
+    "id": "RA-28deda2e53",
+    "source": "Recent Award",
+    "title": "HOME CARE ADVANTAGE INC award at Department of Justice",
+    "prime": "HOME CARE ADVANTAGE INC",
+    "agency": "Department of Justice",
+    "subAgency": "Federal Prison System / Bureau of Prisons",
+    "value": 1099134.78,
+    "awardId": "15B30226F00000001",
+    "solicitationNumber": "",
+    "naics": {
+      "code": "561320",
+      "description": "TEMPORARY HELP SERVICES"
+    },
+    "psc": {
+      "code": "Q201",
+      "description": "MEDICAL- MANAGED HEALTHCARE"
+    },
+    "popStart": "2025-10-01",
+    "popEnd": "2026-09-30",
+    "posture": "Cold outreach",
+    "tier": "",
+    "lane": "",
+    "gates": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "status": "Tracking",
+    "owner": "",
+    "nextAction": "",
+    "nextActionDate": "",
+    "notes": "HOME CARE ADVANTAGE - FY-2026 RP#: 0001-26  VARIOUS MEDICAL SERVICES: LICENSED PRACTICAL NURSE X 5 MEDICAL ASSISTANT X 4 PHARMACY TECH X 12 PHLEBOTEMIST X 5  TASK ORDER TO COVER PP3 OF BPA 15BFA023A00000058: OCTOBER 1, 2025 - SEPTEMBER 30, 2026.",
+    "dateAdded": "2026-11-09",
+    "lastTouched": "2026-11-09"
+  },
+  {
+    "id": "EX-c36c9836d0",
+    "source": "Expiring Contract",
+    "title": "Recompete: VERTEX MODERNIZATION AND SUSTAINMENT LLC at Department of Defense (ends 2027-06-30)",
+    "prime": "VERTEX MODERNIZATION AND SUSTAINMENT LLC",
+    "agency": "Department of Defense",
+    "subAgency": "Department of the Army",
+    "value": 19539221.16,
+    "awardId": "W58RGZ25F0320",
+    "solicitationNumber": "",
+    "naics": {
+      "code": "541512",
+      "description": "COMPUTER SYSTEMS DESIGN SERVICES"
+    },
+    "psc": {
+      "code": "R425",
+      "description": "SUPPORT- PROFESSIONAL: ENGINEERING/TECHNICAL"
+    },
+    "popStart": "2025-06-26",
+    "popEnd": "2027-06-30",
+    "posture": "Position",
+    "tier": "",
+    "lane": "",
+    "gates": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "status": "Tracking",
+    "owner": "",
+    "nextAction": "Confirm shaping window and request current contract via FOIA",
+    "nextActionDate": "",
+    "notes": "THE IS COST PLUS FIXED FEE SERVICES CONTRACT IN SUPPORT OF IVAS AND AIR WARRIOR.",
+    "dateAdded": "2026-11-09",
+    "lastTouched": "2026-11-09"
+  },
+  {
+    "id": "EX-5e5a5b2d89",
+    "source": "Expiring Contract",
+    "title": "Recompete: TOTAL COMPUTER SOLUTIONS, INC. at Department of Defense (ends 2027-02-21)",
+    "prime": "TOTAL COMPUTER SOLUTIONS, INC.",
+    "agency": "Department of Defense",
+    "subAgency": "Department of the Army",
+    "value": 17694159.42,
+    "awardId": "W31P4Q22FF002",
+    "solicitationNumber": "",
+    "naics": {
+      "code": "541611",
+      "description": "ADMINISTRATIVE MANAGEMENT AND GENERAL MANAGEMENT CONSULTING SERVICES"
+    },
+    "psc": {
+      "code": "R408",
+      "description": "SUPPORT- PROFESSIONAL: PROGRAM MANAGEMENT/SUPPORT"
+    },
+    "popStart": "2022-02-18",
+    "popEnd": "2027-02-21",
+    "posture": "Compete/Team",
+    "tier": "",
+    "lane": "",
+    "gates": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "status": "Tracking",
+    "owner": "",
+    "nextAction": "Confirm shaping window and request current contract via FOIA",
+    "nextActionDate": "",
+    "notes": "EXPRESS TASK ORDER AWARD FOR BUSINESS AND ANALYTICAL SUPPORT FOR CARGO HELICOPTER PROJECT MANAGER OFFICE",
+    "dateAdded": "2026-11-09",
+    "lastTouched": "2026-11-09"
+  },
+  {
+    "id": "EX-49ac67421f",
+    "source": "Expiring Contract",
+    "title": "Recompete: STRATEGIC TECHNICAL SERVICES LLC at Department of Defense (ends 2027-06-28)",
+    "prime": "STRATEGIC TECHNICAL SERVICES LLC",
+    "agency": "Department of Defense",
+    "subAgency": "Department of the Army",
+    "value": 17353987.9,
+    "awardId": "W56HZV22C0051",
+    "solicitationNumber": "",
+    "naics": {
+      "code": "541512",
+      "description": "COMPUTER SYSTEMS DESIGN SERVICES"
+    },
+    "psc": {
+      "code": "AC13",
+      "description": "NATIONAL DEFENSE R&D SERVICES; DEPARTMENT OF DEFENSE - MILITARY; EXPERIMENTAL DEVELOPMENT"
+    },
+    "popStart": "2022-06-28",
+    "popEnd": "2027-06-28",
+    "posture": "Position",
+    "tier": "",
+    "lane": "",
+    "gates": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "status": "Tracking",
+    "owner": "",
+    "nextAction": "Confirm shaping window and request current contract via FOIA",
+    "nextActionDate": "",
+    "notes": "NEW CONTRACT TO CONTINUE WINDCHILL SERVICES",
+    "dateAdded": "2026-11-09",
+    "lastTouched": "2026-11-09"
+  },
+  {
+    "id": "EX-a7ae5a9848",
+    "source": "Expiring Contract",
+    "title": "Recompete: ATL-VISTA MPJV, LLC at Department of Defense (ends 2027-04-21)",
+    "prime": "ATL-VISTA MPJV, LLC",
+    "agency": "Department of Defense",
+    "subAgency": "Department of the Army",
+    "value": 16202382.1,
+    "awardId": "W15P7T24C0002",
+    "solicitationNumber": "",
+    "naics": {
+      "code": "541511",
+      "description": "CUSTOM COMPUTER PROGRAMMING SERVICES"
+    },
+    "psc": {
+      "code": "R425",
+      "description": "SUPPORT- PROFESSIONAL: ENGINEERING/TECHNICAL"
+    },
+    "popStart": "2024-04-22",
+    "popEnd": "2027-04-21",
+    "posture": "Compete/Team",
+    "tier": "",
+    "lane": "",
+    "gates": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "status": "Tracking",
+    "owner": "",
+    "nextAction": "Confirm shaping window and request current contract via FOIA",
+    "nextActionDate": "",
+    "notes": "AWARD OF CONTRACT FOR ARMY FOOD MANAGEMENT INFORMATION SYSTEM  SUPPORT SERVICES. BASE & 4-YEAR OPTION COST PLUS FIXED FEE  CONTRACT. OBLIGATE FUNDS TOWARDS BASE YEAR.",
+    "dateAdded": "2026-11-09",
+    "lastTouched": "2026-11-09"
+  },
+  {
+    "id": "EX-3f704f0576",
+    "source": "Expiring Contract",
+    "title": "Recompete: BOOZ ALLEN HAMILTON INC at Department of Defense (ends 2027-02-28)",
+    "prime": "BOOZ ALLEN HAMILTON INC",
+    "agency": "Department of Defense",
+    "subAgency": "Department of the Army",
+    "value": 14699723.18,
+    "awardId": "W519TC23C0044",
+    "solicitationNumber": "",
+    "naics": {
+      "code": "541611",
+      "description": "ADMINISTRATIVE MANAGEMENT AND GENERAL MANAGEMENT CONSULTING SERVICES"
+    },
+    "psc": {
+      "code": "R799",
+      "description": "SUPPORT- MANAGEMENT: OTHER"
+    },
+    "popStart": "2023-08-31",
+    "popEnd": "2027-02-28",
+    "posture": "Compete/Team",
+    "tier": "",
+    "lane": "",
+    "gates": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "status": "Tracking",
+    "owner": "",
+    "nextAction": "Confirm shaping window and request current contract via FOIA",
+    "nextActionDate": "",
+    "notes": "QUALITY ASSURANCE DATA FOR ARLINGTON NATIONAL CEMETERY",
+    "dateAdded": "2026-11-09",
+    "lastTouched": "2026-11-09"
+  },
+  {
+    "id": "EX-3cf95a73bb",
+    "source": "Expiring Contract",
+    "title": "Recompete: KONIAG DATA SOLUTIONS LLC at Department of Defense (ends 2027-03-18)",
+    "prime": "KONIAG DATA SOLUTIONS LLC",
+    "agency": "Department of Defense",
+    "subAgency": "Department of the Army",
+    "value": 14682084.48,
+    "awardId": "W15QKN26F0069",
+    "solicitationNumber": "",
+    "naics": {
+      "code": "541611",
+      "description": "ADMINISTRATIVE MANAGEMENT AND GENERAL MANAGEMENT CONSULTING SERVICES"
+    },
+    "psc": {
+      "code": "R499",
+      "description": "SUPPORT- PROFESSIONAL: OTHER"
+    },
+    "popStart": "2026-02-02",
+    "popEnd": "2027-03-18",
+    "posture": "Compete/Team",
+    "tier": "",
+    "lane": "",
+    "gates": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "status": "Tracking",
+    "owner": "",
+    "nextAction": "Confirm shaping window and request current contract via FOIA",
+    "nextActionDate": "",
+    "notes": "TASK ORDER AWARD FOR JOINT PROGRAM EXECUTIVE OFFICE ARMAMENTS AND AMMUNITION (JPEO A&A) PROFESSIONAL STAFF SUPPORT SERVICES (PS3).",
+    "dateAdded": "2026-11-09",
+    "lastTouched": "2026-11-09"
+  },
+  {
+    "id": "EX-654f6baeb5",
+    "source": "Expiring Contract",
+    "title": "Recompete: LEIDOS, INC. at Department of Defense (ends 2028-03-10)",
+    "prime": "LEIDOS, INC.",
+    "agency": "Department of Defense",
+    "subAgency": "Department of the Army",
+    "value": 14268393.22,
+    "awardId": "W909MY24F0049",
+    "solicitationNumber": "",
+    "naics": {
+      "code": "541512",
+      "description": "COMPUTER SYSTEMS DESIGN SERVICES"
+    },
+    "psc": {
+      "code": "5810",
+      "description": "COMMUNICATIONS SECURITY EQUIPMENT AND COMPONENTS"
+    },
+    "popStart": "2024-09-27",
+    "popEnd": "2028-03-10",
+    "posture": "Position",
+    "tier": "",
+    "lane": "",
+    "gates": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "status": "Tracking",
+    "owner": "",
+    "nextAction": "Confirm shaping window and request current contract via FOIA",
+    "nextActionDate": "",
+    "notes": "THIS ORDER PROVIDES CYBERSECURITY BASELINE MANAGEMENT SUPPORT FOR ALL INSTALLATIONS OPERATING THE AUTOMATED INTELLIGENT ENTRY (AIE) SYSTEM.",
+    "dateAdded": "2026-11-09",
+    "lastTouched": "2026-11-09"
+  },
+  {
+    "id": "EX-6e73fcbb46",
+    "source": "Expiring Contract",
+    "title": "Recompete: LEIDOS, INC. at Department of Defense (ends 2028-07-12)",
+    "prime": "LEIDOS, INC.",
+    "agency": "Department of Defense",
+    "subAgency": "Department of the Army",
+    "value": 12960800.84,
+    "awardId": "W909MY25F0080",
+    "solicitationNumber": "",
+    "naics": {
+      "code": "541512",
+      "description": "COMPUTER SYSTEMS DESIGN SERVICES"
+    },
+    "psc": {
+      "code": "5810",
+      "description": "COMMUNICATIONS SECURITY EQUIPMENT AND COMPONENTS"
+    },
+    "popStart": "2025-08-26",
+    "popEnd": "2028-07-12",
+    "posture": "Shape",
+    "tier": "",
+    "lane": "",
+    "gates": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "status": "Tracking",
+    "owner": "",
+    "nextAction": "Confirm shaping window and request current contract via FOIA",
+    "nextActionDate": "",
+    "notes": "THIS REQUIREMENT SUPPORTS THE AUTOMATED INSTALLATION ENTRY TO DEVELOP AND DEPLOY ADDITIONAL AUTOMATED VETTING CAPABILITY.",
+    "dateAdded": "2026-11-09",
+    "lastTouched": "2026-11-09"
+  },
+  {
+    "id": "EX-05e23a137f",
+    "source": "Expiring Contract",
+    "title": "Recompete: BOWHEAD PROGRAM MANAGEMENT & OPERATIONS, LLC at Department of Defense (ends 2027-05-29)",
+    "prime": "BOWHEAD PROGRAM MANAGEMENT & OPERATIONS, LLC",
+    "agency": "Department of Defense",
+    "subAgency": "Department of the Army",
+    "value": 12298938.7,
+    "awardId": "W15QKN26F0103",
+    "solicitationNumber": "",
+    "naics": {
+      "code": "541611",
+      "description": "ADMINISTRATIVE MANAGEMENT AND GENERAL MANAGEMENT CONSULTING SERVICES"
+    },
+    "psc": {
+      "code": "R408",
+      "description": "SUPPORT- PROFESSIONAL: PROGRAM MANAGEMENT/SUPPORT"
+    },
+    "popStart": "2026-05-29",
+    "popEnd": "2027-05-29",
+    "posture": "Position",
+    "tier": "",
+    "lane": "",
+    "gates": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "status": "Tracking",
+    "owner": "",
+    "nextAction": "Confirm shaping window and request current contract via FOIA",
+    "nextActionDate": "",
+    "notes": "PM CCS SUPPORT SERVICES CONTRACT TASK ORDER 0004",
+    "dateAdded": "2026-11-09",
+    "lastTouched": "2026-11-09"
+  },
+  {
+    "id": "EX-c9dc269b21",
+    "source": "Expiring Contract",
+    "title": "Recompete: YUDRIO INC at Department of Justice (ends 2027-09-30)",
+    "prime": "YUDRIO INC",
+    "agency": "Department of Justice",
+    "subAgency": "Offices, Boards and Divisions",
+    "value": 12174634.94,
+    "awardId": "15JPSS25F00000926",
+    "solicitationNumber": "",
+    "naics": {
+      "code": "541511",
+      "description": "CUSTOM COMPUTER PROGRAMMING SERVICES"
+    },
+    "psc": {
+      "code": "DA01",
+      "description": "IT AND TELECOM - BUSINESS APPLICATION/APPLICATION DEVELOPMENT SUPPORT SERVICES (LABOR)"
+    },
+    "popStart": "2025-10-01",
+    "popEnd": "2027-09-30",
+    "posture": "Position",
+    "tier": "",
+    "lane": "",
+    "gates": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "status": "Tracking",
+    "owner": "",
+    "nextAction": "Confirm shaping window and request current contract via FOIA",
+    "nextActionDate": "",
+    "notes": "CIVCORE CONFIGURATION SERVICES",
+    "dateAdded": "2026-11-09",
+    "lastTouched": "2026-11-09"
+  },
+  {
+    "id": "EX-2c52d75d2b",
+    "source": "Expiring Contract",
+    "title": "Recompete: BIGBEAR.AI FEDERAL, LLC at Department of Defense (ends 2027-09-30)",
+    "prime": "BIGBEAR.AI FEDERAL, LLC",
+    "agency": "Department of Defense",
+    "subAgency": "Department of the Army",
+    "value": 12117595.32,
+    "awardId": "W519TC25C0017",
+    "solicitationNumber": "",
+    "naics": {
+      "code": "541512",
+      "description": "COMPUTER SYSTEMS DESIGN SERVICES"
+    },
+    "psc": {
+      "code": "R408",
+      "description": "SUPPORT- PROFESSIONAL: PROGRAM MANAGEMENT/SUPPORT"
+    },
+    "popStart": "2025-03-03",
+    "popEnd": "2027-09-30",
+    "posture": "Position",
+    "tier": "",
+    "lane": "",
+    "gates": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "status": "Tracking",
+    "owner": "",
+    "nextAction": "Confirm shaping window and request current contract via FOIA",
+    "nextActionDate": "",
+    "notes": "COMMERICAL SOLUTIONS OPENING (CSO) FROM TRADEWINDS SOLUTIONS MARKETPLACE FOR THE ORION DECISION SUPPORT PLATFORM (DSP)",
+    "dateAdded": "2026-11-09",
+    "lastTouched": "2026-11-09"
+  },
+  {
+    "id": "EX-ab37a43a0a",
+    "source": "Expiring Contract",
+    "title": "Recompete: LEIDOS, INC. at Department of Defense (ends 2028-06-22)",
+    "prime": "LEIDOS, INC.",
+    "agency": "Department of Defense",
+    "subAgency": "Department of the Army",
+    "value": 11764065.72,
+    "awardId": "W909MY26F0023",
+    "solicitationNumber": "",
+    "naics": {
+      "code": "541512",
+      "description": "COMPUTER SYSTEMS DESIGN SERVICES"
+    },
+    "psc": {
+      "code": "5810",
+      "description": "COMMUNICATIONS SECURITY EQUIPMENT AND COMPONENTS"
+    },
+    "popStart": "2026-06-23",
+    "popEnd": "2028-06-22",
+    "posture": "Shape",
+    "tier": "",
+    "lane": "",
+    "gates": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "status": "Tracking",
+    "owner": "",
+    "nextAction": "Confirm shaping window and request current contract via FOIA",
+    "nextActionDate": "",
+    "notes": "THIS REQUIREMENT PURCHASES EQUIPMENT AND ANCILLARY SERVICES ON THE AUTOMATED INSTALLATION ENTRY BASE ENTRY SYSTEM.",
+    "dateAdded": "2026-11-09",
+    "lastTouched": "2026-11-09"
+  },
+  {
+    "id": "EX-b2195275d1",
+    "source": "Expiring Contract",
+    "title": "Recompete: LEIDOS, INC. at Department of Defense (ends 2027-05-09)",
+    "prime": "LEIDOS, INC.",
+    "agency": "Department of Defense",
+    "subAgency": "Department of the Army",
+    "value": 11518730.74,
+    "awardId": "W909MY24F0046",
+    "solicitationNumber": "",
+    "naics": {
+      "code": "541512",
+      "description": "COMPUTER SYSTEMS DESIGN SERVICES"
+    },
+    "psc": {
+      "code": "5810",
+      "description": "COMMUNICATIONS SECURITY EQUIPMENT AND COMPONENTS"
+    },
+    "popStart": "2024-09-11",
+    "popEnd": "2027-05-09",
+    "posture": "Position",
+    "tier": "",
+    "lane": "",
+    "gates": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "status": "Tracking",
+    "owner": "",
+    "nextAction": "Confirm shaping window and request current contract via FOIA",
+    "nextActionDate": "",
+    "notes": "THIS ORDER PROVIDES CONTRACTOR LOGISTICS SUPPORT FOR THE AUTOMATED INTELLIGENT ENTRY SYSTEM.",
+    "dateAdded": "2026-11-09",
+    "lastTouched": "2026-11-09"
+  }
+]
