@@ -1,0 +1,1055 @@
+[
+  {
+    "id": "RA-1c61f2bea3",
+    "source": "Recent Award",
+    "title": "KATMAI RESOURCE MANAGEMENT, LLC award at Department of Health and Human Services",
+    "prime": "KATMAI RESOURCE MANAGEMENT, LLC",
+    "agency": "Department of Health and Human Services",
+    "subAgency": "Centers for Disease Control and Prevention",
+    "value": 22329302.37,
+    "awardId": "75D30119C05742",
+    "solicitationNumber": "",
+    "naics": {
+      "code": "541512",
+      "description": "COMPUTER SYSTEMS DESIGN SERVICES"
+    },
+    "psc": {
+      "code": "R499",
+      "description": "SUPPORT- PROFESSIONAL: OTHER"
+    },
+    "popStart": "2019-07-20",
+    "popEnd": "2024-07-19",
+    "posture": "Cold outreach",
+    "tier": "",
+    "lane": "",
+    "gates": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "status": "Tracking",
+    "owner": "",
+    "nextAction": "",
+    "nextActionDate": "",
+    "notes": "CANCER SURVEILLANCE",
+    "dateAdded": "2026-12-01",
+    "lastTouched": "2026-12-01"
+  },
+  {
+    "id": "RA-9745d0b4a7",
+    "source": "Recent Award",
+    "title": "THE HILL GROUP INC award at Department of Health and Human Services",
+    "prime": "THE HILL GROUP INC",
+    "agency": "Department of Health and Human Services",
+    "subAgency": "Indian Health Service",
+    "value": 18833318.0,
+    "awardId": "75H70423C00002",
+    "solicitationNumber": "",
+    "naics": {
+      "code": "541611",
+      "description": "ADMINISTRATIVE MANAGEMENT AND GENERAL MANAGEMENT CONSULTING SERVICES"
+    },
+    "psc": {
+      "code": "R799",
+      "description": "SUPPORT- MANAGEMENT: OTHER"
+    },
+    "popStart": "2022-12-02",
+    "popEnd": "2027-12-02",
+    "posture": "Cold outreach",
+    "tier": "",
+    "lane": "",
+    "gates": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "status": "Tracking",
+    "owner": "",
+    "nextAction": "",
+    "nextActionDate": "",
+    "notes": "OCPS DDTP MULTIPLE SERVICES AWARD.",
+    "dateAdded": "2026-12-01",
+    "lastTouched": "2026-12-01"
+  },
+  {
+    "id": "RA-36f54a8898",
+    "source": "Recent Award",
+    "title": "BRYTECH INC award at Department of Justice",
+    "prime": "BRYTECH INC",
+    "agency": "Department of Justice",
+    "subAgency": "Federal Bureau of Investigation",
+    "value": 15749999.57,
+    "awardId": "15F06727F0000041",
+    "solicitationNumber": "",
+    "naics": {
+      "code": "541512",
+      "description": "COMPUTER SYSTEMS DESIGN SERVICES"
+    },
+    "psc": {
+      "code": "7B22",
+      "description": "IT AND TELECOM - COMPUTE: SERVERS (HARDWARE AND PERPETUAL LICENSE SOFTWARE)"
+    },
+    "popStart": "2026-12-01",
+    "popEnd": "2027-11-29",
+    "posture": "Cold outreach",
+    "tier": "",
+    "lane": "",
+    "gates": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "status": "Tracking",
+    "owner": "",
+    "nextAction": "",
+    "nextActionDate": "",
+    "notes": "IBM",
+    "dateAdded": "2026-12-01",
+    "lastTouched": "2026-12-01"
+  },
+  {
+    "id": "RA-33ee2251df",
+    "source": "Recent Award",
+    "title": "MOST INVESTMENTS, LLC award at Department of Health and Human Services",
+    "prime": "MOST INVESTMENTS, LLC",
+    "agency": "Department of Health and Human Services",
+    "subAgency": "Agency for Healthcare Research and Quality",
+    "value": 10767423.0,
+    "awardId": "75Q80125F80001",
+    "solicitationNumber": "",
+    "naics": {
+      "code": "541511",
+      "description": "CUSTOM COMPUTER PROGRAMMING SERVICES"
+    },
+    "psc": {
+      "code": "R499",
+      "description": "SUPPORT- PROFESSIONAL: OTHER"
+    },
+    "popStart": "2024-12-01",
+    "popEnd": "2027-03-06",
+    "posture": "Cold outreach",
+    "tier": "",
+    "lane": "",
+    "gates": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "status": "Tracking",
+    "owner": "",
+    "nextAction": "",
+    "nextActionDate": "",
+    "notes": "HEALTHCARE DATA ANALYTICS AND STATISTICAL PRODUCTS AWARD",
+    "dateAdded": "2026-12-01",
+    "lastTouched": "2026-12-01"
+  },
+  {
+    "id": "RA-657eacd4cd",
+    "source": "Recent Award",
+    "title": "NTT DATA SERVICES FEDERAL GOVERNMENT, LLC award at Department of Health and Human Services",
+    "prime": "NTT DATA SERVICES FEDERAL GOVERNMENT, LLC",
+    "agency": "Department of Health and Human Services",
+    "subAgency": "Centers for Disease Control and Prevention",
+    "value": 5954435.38,
+    "awardId": "75D30127F21779",
+    "solicitationNumber": "",
+    "naics": {
+      "code": "541512",
+      "description": "COMPUTER SYSTEMS DESIGN SERVICES"
+    },
+    "psc": {
+      "code": "DA01",
+      "description": "IT AND TELECOM - BUSINESS APPLICATION/APPLICATION DEVELOPMENT SUPPORT SERVICES (LABOR)"
+    },
+    "popStart": "2026-12-01",
+    "popEnd": "2027-02-28",
+    "posture": "Cold outreach",
+    "tier": "",
+    "lane": "",
+    "gates": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "status": "Tracking",
+    "owner": "",
+    "nextAction": "",
+    "nextActionDate": "",
+    "notes": "INFORMATION TECHNOLOGY INFRASTRUCTURE SUPPORT SERVICES - BRIDGE CONTRACT - EO 14398",
+    "dateAdded": "2026-12-01",
+    "lastTouched": "2026-12-01"
+  },
+  {
+    "id": "RA-5869b1c7ab",
+    "source": "Recent Award",
+    "title": "GENERAL DYNAMICS INFORMATION TECHNOLOGY, INC. award at Department of Justice",
+    "prime": "GENERAL DYNAMICS INFORMATION TECHNOLOGY, INC.",
+    "agency": "Department of Justice",
+    "subAgency": "Office of Justice Programs",
+    "value": 5447101.87,
+    "awardId": "15PTDD24F00000001",
+    "solicitationNumber": "",
+    "naics": {
+      "code": "541511",
+      "description": "CUSTOM COMPUTER PROGRAMMING SERVICES"
+    },
+    "psc": {
+      "code": "DF01",
+      "description": "IT AND TELECOM - IT MANAGEMENT SUPPORT SERVICES (LABOR)"
+    },
+    "popStart": "2024-04-01",
+    "popEnd": "2025-01-30",
+    "posture": "Cold outreach",
+    "tier": "",
+    "lane": "",
+    "gates": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "status": "Tracking",
+    "owner": "",
+    "nextAction": "",
+    "nextActionDate": "",
+    "notes": "TECHNICAL PROGRAM MANAGEMENT BPA ORDER - TASK 1",
+    "dateAdded": "2026-12-01",
+    "lastTouched": "2026-12-01"
+  },
+  {
+    "id": "RA-b2ab7cbab0",
+    "source": "Recent Award",
+    "title": "ODDBALL, INC. award at Department of Health and Human Services",
+    "prime": "ODDBALL, INC.",
+    "agency": "Department of Health and Human Services",
+    "subAgency": "Centers for Medicare and Medicaid Services",
+    "value": 5163226.03,
+    "awardId": "75FCMC27F0005",
+    "solicitationNumber": "",
+    "naics": {
+      "code": "541511",
+      "description": "CUSTOM COMPUTER PROGRAMMING SERVICES"
+    },
+    "psc": {
+      "code": "DC10",
+      "description": "IT AND TELECOM - DATA CENTER AS A SERVICE"
+    },
+    "popStart": "2026-12-01",
+    "popEnd": "2027-03-31",
+    "posture": "Cold outreach",
+    "tier": "",
+    "lane": "",
+    "gates": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "status": "Tracking",
+    "owner": "",
+    "nextAction": "",
+    "nextActionDate": "",
+    "notes": "COMMON WORKING FILE (CWF) IS A MEDICARE PART A AND PART B BENEFIT COORDINATION AND PRE-PAYMENT CLAIMS VALIDATION SYSTEM WHICH USES LOCALIZED DATABASES MAINTAINED BY DESIGNATED CONTRACTORS CALLED 'CWF HOSTS'",
+    "dateAdded": "2026-12-01",
+    "lastTouched": "2026-12-01"
+  },
+  {
+    "id": "RA-8eacf9ce1f",
+    "source": "Recent Award",
+    "title": "CBEYONDATA LLC award at Department of Justice",
+    "prime": "CBEYONDATA LLC",
+    "agency": "Department of Justice",
+    "subAgency": "Offices, Boards and Divisions",
+    "value": 5126077.49,
+    "awardId": "15JA0524F00000031",
+    "solicitationNumber": "",
+    "naics": {
+      "code": "541512",
+      "description": "COMPUTER SYSTEMS DESIGN SERVICES"
+    },
+    "psc": {
+      "code": "R499",
+      "description": "SUPPORT- PROFESSIONAL: OTHER"
+    },
+    "popStart": "2023-12-29",
+    "popEnd": "2026-12-28",
+    "posture": "Cold outreach",
+    "tier": "",
+    "lane": "",
+    "gates": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "status": "Tracking",
+    "owner": "",
+    "nextAction": "",
+    "nextActionDate": "",
+    "notes": "USABUDGET",
+    "dateAdded": "2026-12-01",
+    "lastTouched": "2026-12-01"
+  },
+  {
+    "id": "RA-4101fee3af",
+    "source": "Recent Award",
+    "title": "AGILE5 TECHNOLOGIES INC award at General Services Administration",
+    "prime": "AGILE5 TECHNOLOGIES INC",
+    "agency": "General Services Administration",
+    "subAgency": "Federal Acquisition Service",
+    "value": 4775278.58,
+    "awardId": "47QFAA25F0001",
+    "solicitationNumber": "",
+    "naics": {
+      "code": "541511",
+      "description": "CUSTOM COMPUTER PROGRAMMING SERVICES"
+    },
+    "psc": {
+      "code": "DF01",
+      "description": "IT AND TELECOM - IT MANAGEMENT SUPPORT SERVICES (LABOR)"
+    },
+    "popStart": "2024-11-26",
+    "popEnd": "2025-11-25",
+    "posture": "Cold outreach",
+    "tier": "",
+    "lane": "",
+    "gates": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "status": "Tracking",
+    "owner": "",
+    "nextAction": "",
+    "nextActionDate": "",
+    "notes": "REGULATORY MANAGEMENT BPA ORDER 4  MODERNIZATION OF THE ERULEMAKING SYSTEM TTS",
+    "dateAdded": "2026-12-01",
+    "lastTouched": "2026-12-01"
+  },
+  {
+    "id": "RA-3ed1227b65",
+    "source": "Recent Award",
+    "title": "TFC CONSULTING INC. award at Department of Health and Human Services",
+    "prime": "TFC CONSULTING INC.",
+    "agency": "Department of Health and Human Services",
+    "subAgency": "Office of the Assistant Secretary for Administration",
+    "value": 4069896.03,
+    "awardId": "HHSP233201400005C",
+    "solicitationNumber": "",
+    "naics": {
+      "code": "541611",
+      "description": "ADMINISTRATIVE MANAGEMENT AND GENERAL MANAGEMENT CONSULTING SERVICES"
+    },
+    "psc": {
+      "code": "R703",
+      "description": "SUPPORT- MANAGEMENT: ACCOUNTING"
+    },
+    "popStart": "2014-01-10",
+    "popEnd": "2016-11-30",
+    "posture": "Cold outreach",
+    "tier": "",
+    "lane": "",
+    "gates": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "status": "Tracking",
+    "owner": "",
+    "nextAction": "",
+    "nextActionDate": "",
+    "notes": "IGF::CT::IGF ACCOUNTING SERVICES FOR THE FINANCIAL MANAGEMENT SERVICE, PROGRAM SUPPORT CENTER, HHS",
+    "dateAdded": "2026-12-01",
+    "lastTouched": "2026-12-01"
+  },
+  {
+    "id": "RA-a0dcd167d7",
+    "source": "Recent Award",
+    "title": "METTLE SOLUTIONS LLC award at Department of Health and Human Services",
+    "prime": "METTLE SOLUTIONS LLC",
+    "agency": "Department of Health and Human Services",
+    "subAgency": "Centers for Medicare and Medicaid Services",
+    "value": 3878763.57,
+    "awardId": "75FCMC26F0020",
+    "solicitationNumber": "",
+    "naics": {
+      "code": "541511",
+      "description": "CUSTOM COMPUTER PROGRAMMING SERVICES"
+    },
+    "psc": {
+      "code": "DA01",
+      "description": "IT AND TELECOM - BUSINESS APPLICATION/APPLICATION DEVELOPMENT SUPPORT SERVICES (LABOR)"
+    },
+    "popStart": "2025-12-01",
+    "popEnd": "2026-11-30",
+    "posture": "Cold outreach",
+    "tier": "",
+    "lane": "",
+    "gates": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "status": "Tracking",
+    "owner": "",
+    "nextAction": "",
+    "nextActionDate": "",
+    "notes": "THE PURPOSE OF THIS TASK ORDER IS TO PROCURE INFORMATION TECHNOLOGY SERVICES TO CONTINUE THE OPERATION, MAINTENANCE, AND DEVELOPMENT AND ENHANCEMENTS OF THE PROVIDER COMPLIANCE GROUP FAST HEALTHCARE INTEROPERABILITY RESOURCES (PCG FHIR) SERVER THAT O",
+    "dateAdded": "2026-12-01",
+    "lastTouched": "2026-12-01"
+  },
+  {
+    "id": "RA-3fa8b47409",
+    "source": "Recent Award",
+    "title": "CHICKASAW STRATEGIC POINTE, LLC award at General Services Administration",
+    "prime": "CHICKASAW STRATEGIC POINTE, LLC",
+    "agency": "General Services Administration",
+    "subAgency": "Federal Acquisition Service",
+    "value": 3595092.57,
+    "awardId": "47QFRA22F0006",
+    "solicitationNumber": "",
+    "naics": {
+      "code": "541512",
+      "description": "COMPUTER SYSTEMS DESIGN SERVICES"
+    },
+    "psc": {
+      "code": "DF01",
+      "description": "IT AND TELECOM - IT MANAGEMENT SUPPORT SERVICES (LABOR)"
+    },
+    "popStart": "2022-04-01",
+    "popEnd": "2026-09-30",
+    "posture": "Cold outreach",
+    "tier": "",
+    "lane": "",
+    "gates": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "status": "Tracking",
+    "owner": "",
+    "nextAction": "",
+    "nextActionDate": "",
+    "notes": "FMWF WORKFLOW SYSTEM ADMINISTRATION SERVICES",
+    "dateAdded": "2026-12-01",
+    "lastTouched": "2026-12-01"
+  },
+  {
+    "id": "RA-90b7e090d0",
+    "source": "Recent Award",
+    "title": "EXPLORE DIGITS INC award at Department of Health and Human Services",
+    "prime": "EXPLORE DIGITS INC",
+    "agency": "Department of Health and Human Services",
+    "subAgency": "Centers for Medicare and Medicaid Services",
+    "value": 2991021.86,
+    "awardId": "75FCMC22C0047",
+    "solicitationNumber": "",
+    "naics": {
+      "code": "541611",
+      "description": "ADMINISTRATIVE MANAGEMENT AND GENERAL MANAGEMENT CONSULTING SERVICES"
+    },
+    "psc": {
+      "code": "R405",
+      "description": "SUPPORT- PROFESSIONAL: OPERATIONS RESEARCH/QUANTITATIVE ANALYSIS"
+    },
+    "popStart": "2022-09-23",
+    "popEnd": "2025-03-07",
+    "posture": "Cold outreach",
+    "tier": "",
+    "lane": "",
+    "gates": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "status": "Tracking",
+    "owner": "",
+    "nextAction": "",
+    "nextActionDate": "",
+    "notes": "PCG COMPARATIVE BILLING REPORT AND PROGRAM FOR EVALUATING PAYMENT PATTERNS ELECTRONIC REPORT DATA ANALYSIS (PCG CBR/PEPPER DA) CONTRACT",
+    "dateAdded": "2026-12-01",
+    "lastTouched": "2026-12-01"
+  },
+  {
+    "id": "RA-cdf8c61edf",
+    "source": "Recent Award",
+    "title": "ICF MACRO INC award at Department of Health and Human Services",
+    "prime": "ICF MACRO INC",
+    "agency": "Department of Health and Human Services",
+    "subAgency": "Centers for Disease Control and Prevention",
+    "value": 2707711.1,
+    "awardId": "HHSD2002003019260013",
+    "solicitationNumber": "",
+    "naics": {
+      "code": "541611",
+      "description": "ADMINISTRATIVE MANAGEMENT AND GENERAL MANAGEMENT CONSULTING SERVICES"
+    },
+    "psc": {
+      "code": "AJ72",
+      "description": "R&D- GENERAL SCIENCE/TECHNOLOGY: SOCIAL SCIENCES (APPLIED RESEARCH/EXPLORATORY DEVELOPMENT)"
+    },
+    "popStart": "2007-09-20",
+    "popEnd": "2009-12-31",
+    "posture": "Warm - route via channel",
+    "tier": "",
+    "lane": "",
+    "gates": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "status": "Tracking",
+    "owner": "",
+    "nextAction": "",
+    "nextActionDate": "",
+    "notes": "TECH SERV HIV, STD &TB-LARGE",
+    "dateAdded": "2026-12-01",
+    "lastTouched": "2026-12-01"
+  },
+  {
+    "id": "RA-b79f266225",
+    "source": "Recent Award",
+    "title": "VERSATECH INC award at Department of Health and Human Services",
+    "prime": "VERSATECH INC",
+    "agency": "Department of Health and Human Services",
+    "subAgency": "Office of the Assistant Secretary for Administration",
+    "value": 2437943.53,
+    "awardId": "HHSP233201450035A",
+    "solicitationNumber": "",
+    "naics": {
+      "code": "541618",
+      "description": "OTHER MANAGEMENT CONSULTING SERVICES"
+    },
+    "psc": {
+      "code": "R422",
+      "description": "SUPPORT- PROFESSIONAL: MARKET RESEARCH/PUBLIC OPINION"
+    },
+    "popStart": "2014-09-23",
+    "popEnd": "2018-05-31",
+    "posture": "Cold outreach",
+    "tier": "",
+    "lane": "",
+    "gates": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "status": "Tracking",
+    "owner": "",
+    "nextAction": "",
+    "nextActionDate": "",
+    "notes": "IGF::CL::IGFPATIENT ENGAGEMENT STRATEGIC COMMUNICATIONS",
+    "dateAdded": "2026-12-01",
+    "lastTouched": "2026-12-01"
+  },
+  {
+    "id": "RA-c1d27a9dec",
+    "source": "Recent Award",
+    "title": "CAPITOL ADVISORS ON TECHNOLOGY, LLC award at General Services Administration",
+    "prime": "CAPITOL ADVISORS ON TECHNOLOGY, LLC",
+    "agency": "General Services Administration",
+    "subAgency": "Office of Administrative Services",
+    "value": 2045990.4,
+    "awardId": "47HAA023F0166",
+    "solicitationNumber": "",
+    "naics": {
+      "code": "541611",
+      "description": "ADMINISTRATIVE MANAGEMENT AND GENERAL MANAGEMENT CONSULTING SERVICES"
+    },
+    "psc": {
+      "code": "R699",
+      "description": "SUPPORT- ADMINISTRATIVE: OTHER"
+    },
+    "popStart": "2023-09-30",
+    "popEnd": "2027-09-29",
+    "posture": "Cold outreach",
+    "tier": "",
+    "lane": "",
+    "gates": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "status": "Tracking",
+    "owner": "",
+    "nextAction": "",
+    "nextActionDate": "",
+    "notes": "REGION 6 PAYROLL LABOR SUPPORT",
+    "dateAdded": "2026-12-01",
+    "lastTouched": "2026-12-01"
+  },
+  {
+    "id": "RA-272430fef0",
+    "source": "Recent Award",
+    "title": "DELOITTE CONSULTING LLP award at Department of Health and Human Services",
+    "prime": "DELOITTE CONSULTING LLP",
+    "agency": "Department of Health and Human Services",
+    "subAgency": "Office of the Assistant Secretary for Administration",
+    "value": 1928459.38,
+    "awardId": "75P00120F37028",
+    "solicitationNumber": "",
+    "naics": {
+      "code": "541611",
+      "description": "ADMINISTRATIVE MANAGEMENT AND GENERAL MANAGEMENT CONSULTING SERVICES"
+    },
+    "psc": {
+      "code": "R499",
+      "description": "SUPPORT- PROFESSIONAL: OTHER"
+    },
+    "popStart": "2020-09-17",
+    "popEnd": "2021-12-17",
+    "posture": "Warm - route via channel",
+    "tier": "",
+    "lane": "",
+    "gates": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "status": "Tracking",
+    "owner": "",
+    "nextAction": "",
+    "nextActionDate": "",
+    "notes": "OFFICE OF ACQUISITIONS (OA) STAFFING STUDY AND TECHNICAL SUPPORT SERVICES",
+    "dateAdded": "2026-12-01",
+    "lastTouched": "2026-12-01"
+  },
+  {
+    "id": "RA-4ae9532461",
+    "source": "Recent Award",
+    "title": "LEIDOS, INC. award at Department of Justice",
+    "prime": "LEIDOS, INC.",
+    "agency": "Department of Justice",
+    "subAgency": "Office of Justice Programs",
+    "value": 1818680.84,
+    "awardId": "15PCMD24F00000002",
+    "solicitationNumber": "",
+    "naics": {
+      "code": "541611",
+      "description": "ADMINISTRATIVE MANAGEMENT AND GENERAL MANAGEMENT CONSULTING SERVICES"
+    },
+    "psc": {
+      "code": "R499",
+      "description": "SUPPORT- PROFESSIONAL: OTHER"
+    },
+    "popStart": "2024-03-01",
+    "popEnd": "2024-12-31",
+    "posture": "Cold outreach",
+    "tier": "",
+    "lane": "",
+    "gates": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "status": "Tracking",
+    "owner": "",
+    "nextAction": "",
+    "nextActionDate": "",
+    "notes": "OCOM DEDICATED COMMUNICATION SUPPORT SERVICES.",
+    "dateAdded": "2026-12-01",
+    "lastTouched": "2026-12-01"
+  },
+  {
+    "id": "RA-28927616ac",
+    "source": "Recent Award",
+    "title": "GENERAL DYNAMICS INFORMATION TECHNOLOGY, INC. award at Department of Justice",
+    "prime": "GENERAL DYNAMICS INFORMATION TECHNOLOGY, INC.",
+    "agency": "Department of Justice",
+    "subAgency": "Office of Justice Programs",
+    "value": 1552066.29,
+    "awardId": "15PTDD24F00000003",
+    "solicitationNumber": "",
+    "naics": {
+      "code": "541511",
+      "description": "CUSTOM COMPUTER PROGRAMMING SERVICES"
+    },
+    "psc": {
+      "code": "DA01",
+      "description": "IT AND TELECOM - BUSINESS APPLICATION/APPLICATION DEVELOPMENT SUPPORT SERVICES (LABOR)"
+    },
+    "popStart": "2024-04-01",
+    "popEnd": "2025-01-30",
+    "posture": "Cold outreach",
+    "tier": "",
+    "lane": "",
+    "gates": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "status": "Tracking",
+    "owner": "",
+    "nextAction": "",
+    "nextActionDate": "",
+    "notes": "ENTERPRISE DATA ARCHITECTURE TASK 3 BPA ORDER",
+    "dateAdded": "2026-12-01",
+    "lastTouched": "2026-12-01"
+  },
+  {
+    "id": "RA-0a247efcb5",
+    "source": "Recent Award",
+    "title": "PLANATE MANAGEMENT GROUP LLC award at General Services Administration",
+    "prime": "PLANATE MANAGEMENT GROUP LLC",
+    "agency": "General Services Administration",
+    "subAgency": "Federal Acquisition Service",
+    "value": 1455468.44,
+    "awardId": "47QACA27F0029",
+    "solicitationNumber": "",
+    "naics": {
+      "code": "541611",
+      "description": "ADMINISTRATIVE MANAGEMENT AND GENERAL MANAGEMENT CONSULTING SERVICES"
+    },
+    "psc": {
+      "code": "R499",
+      "description": "SUPPORT- PROFESSIONAL: OTHER"
+    },
+    "popStart": "2026-12-01",
+    "popEnd": "2027-11-30",
+    "posture": "Cold outreach",
+    "tier": "",
+    "lane": "",
+    "gates": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "status": "Tracking",
+    "owner": "",
+    "nextAction": "",
+    "nextActionDate": "",
+    "notes": "47QFWA24F0001  IRAQ PROGRAM MANAGEMENT SUPPORT PMS",
+    "dateAdded": "2026-12-01",
+    "lastTouched": "2026-12-01"
+  },
+  {
+    "id": "RA-fc21c86c95",
+    "source": "Recent Award",
+    "title": "BAY AREA ANESTHESIA LLC award at Department of Health and Human Services",
+    "prime": "BAY AREA ANESTHESIA LLC",
+    "agency": "Department of Health and Human Services",
+    "subAgency": "Indian Health Service",
+    "value": 1375600.0,
+    "awardId": "75H70625F80047",
+    "solicitationNumber": "",
+    "naics": {
+      "code": "561320",
+      "description": "TEMPORARY HELP SERVICES"
+    },
+    "psc": {
+      "code": "Q401",
+      "description": "MEDICAL- NURSING"
+    },
+    "popStart": "2025-08-18",
+    "popEnd": "2027-02-28",
+    "posture": "Cold outreach",
+    "tier": "",
+    "lane": "",
+    "gates": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "status": "Tracking",
+    "owner": "",
+    "nextAction": "",
+    "nextActionDate": "",
+    "notes": "PROVIDE OPD RN/LPN SERVICES FOR ROSEBUD IHS HOSPITAL",
+    "dateAdded": "2026-12-01",
+    "lastTouched": "2026-12-01"
+  },
+  {
+    "id": "RA-682be46447",
+    "source": "Recent Award",
+    "title": "MANILA CONSULTING GROUP, INC. award at Department of Health and Human Services",
+    "prime": "MANILA CONSULTING GROUP, INC.",
+    "agency": "Department of Health and Human Services",
+    "subAgency": "Centers for Disease Control and Prevention",
+    "value": 1139476.97,
+    "awardId": "HHSD2002006165910003",
+    "solicitationNumber": "",
+    "naics": {
+      "code": "541611",
+      "description": "ADMINISTRATIVE MANAGEMENT AND GENERAL MANAGEMENT CONSULTING SERVICES"
+    },
+    "psc": {
+      "code": "6640",
+      "description": "LABORATORY EQUIPMENT AND SUPPLIES"
+    },
+    "popStart": "2006-08-02",
+    "popEnd": "2008-12-31",
+    "posture": "Cold outreach",
+    "tier": "",
+    "lane": "",
+    "gates": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "status": "Tracking",
+    "owner": "",
+    "nextAction": "",
+    "nextActionDate": "",
+    "notes": "BEHAVIOR CHANGE",
+    "dateAdded": "2026-12-01",
+    "lastTouched": "2026-12-01"
+  },
+  {
+    "id": "RA-f922bc54ee",
+    "source": "Recent Award",
+    "title": "TECHSENSUS, LLC award at Department of Health and Human Services",
+    "prime": "TECHSENSUS, LLC",
+    "agency": "Department of Health and Human Services",
+    "subAgency": "Indian Health Service",
+    "value": 1122000.0,
+    "awardId": "75H71024P01401",
+    "solicitationNumber": "",
+    "naics": {
+      "code": "561320",
+      "description": "TEMPORARY HELP SERVICES"
+    },
+    "psc": {
+      "code": "Q401",
+      "description": "MEDICAL- NURSING"
+    },
+    "popStart": "2024-08-29",
+    "popEnd": "2027-06-30",
+    "posture": "Cold outreach",
+    "tier": "",
+    "lane": "",
+    "gates": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "status": "Tracking",
+    "owner": "",
+    "nextAction": "",
+    "nextActionDate": "",
+    "notes": "NON-PERSONAL HEALTHCARE SERVICES FOR THE EMERGENCY DEPARTMENT AT THE GALLUP INDIAN MEDICAL CENTER",
+    "dateAdded": "2026-12-01",
+    "lastTouched": "2026-12-01"
+  },
+  {
+    "id": "RA-e99e3e44e4",
+    "source": "Recent Award",
+    "title": "TECHSENSUS, LLC award at Department of Health and Human Services",
+    "prime": "TECHSENSUS, LLC",
+    "agency": "Department of Health and Human Services",
+    "subAgency": "Indian Health Service",
+    "value": 1122000.0,
+    "awardId": "75H71024P01400",
+    "solicitationNumber": "",
+    "naics": {
+      "code": "561320",
+      "description": "TEMPORARY HELP SERVICES"
+    },
+    "psc": {
+      "code": "Q401",
+      "description": "MEDICAL- NURSING"
+    },
+    "popStart": "2024-08-28",
+    "popEnd": "2027-06-30",
+    "posture": "Cold outreach",
+    "tier": "",
+    "lane": "",
+    "gates": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "status": "Tracking",
+    "owner": "",
+    "nextAction": "",
+    "nextActionDate": "",
+    "notes": "NON-PERSONAL HEALTHCARE SERVICES FOR THE EMERGENCY DEPARTMENT AT THE GALLUP INDIAN MEDICAL CENTER",
+    "dateAdded": "2026-12-01",
+    "lastTouched": "2026-12-01"
+  },
+  {
+    "id": "EX-dd535952ae",
+    "source": "Expiring Contract",
+    "title": "Recompete: HEALTHEDGE SOFTWARE, INC. at Department of Health and Human Services (ends 2027-11-28)",
+    "prime": "HEALTHEDGE SOFTWARE, INC.",
+    "agency": "Department of Health and Human Services",
+    "subAgency": "Centers for Medicare and Medicaid Services",
+    "value": 93075403.2,
+    "awardId": "75FCMC26C0015",
+    "solicitationNumber": "",
+    "naics": {
+      "code": "541512",
+      "description": "COMPUTER SYSTEMS DESIGN SERVICES"
+    },
+    "psc": {
+      "code": "DA01",
+      "description": "IT AND TELECOM - BUSINESS APPLICATION/APPLICATION DEVELOPMENT SUPPORT SERVICES (LABOR)"
+    },
+    "popStart": "2026-05-29",
+    "popEnd": "2027-11-28",
+    "posture": "Position",
+    "tier": "",
+    "lane": "",
+    "gates": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "status": "Tracking",
+    "owner": "",
+    "nextAction": "Confirm shaping window and request current contract via FOIA",
+    "nextActionDate": "",
+    "notes": "THE CENTERS FOR MEDICARE & MEDICAID SERVICES (CMS) SEEKS TO REPLATFORM ITS MEDICARE FEE-FOR-SERVICE (FFS) CLAIMS ADJUDICATION ENVIRONMENT BY REPLACING FOUR LEGACY COBOL-BASED SYSTEMS -- THE MULTI-CARRIER SYSTEM (MCS), FISCAL INTERMEDIARY SHARED SYSTE",
+    "dateAdded": "2026-12-01",
+    "lastTouched": "2026-12-01"
+  },
+  {
+    "id": "EX-97a4baa437",
+    "source": "Expiring Contract",
+    "title": "Recompete: KIKAHA SOLUTIONS, LLC at Department of Defense (ends 2028-11-30)",
+    "prime": "KIKAHA SOLUTIONS, LLC",
+    "agency": "Department of Defense",
+    "subAgency": "Department of the Army",
+    "value": 22680527.91,
+    "awardId": "W91RUS24C0002",
+    "solicitationNumber": "",
+    "naics": {
+      "code": "541513",
+      "description": "COMPUTER FACILITIES MANAGEMENT SERVICES"
+    },
+    "psc": {
+      "code": "DG01",
+      "description": "IT AND TELECOM - NETWORK SUPPORT SERVICES (LABOR)"
+    },
+    "popStart": "2023-12-01",
+    "popEnd": "2028-11-30",
+    "posture": "Shape",
+    "tier": "",
+    "lane": "",
+    "gates": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "status": "Tracking",
+    "owner": "",
+    "nextAction": "Confirm shaping window and request current contract via FOIA",
+    "nextActionDate": "",
+    "notes": "UNITED STATES ARMY 30TH SIGNAL BATTALION NETWORK ENTERPRISE CENTER ARMY INFORMATION TECHNOLOGY PORTFOLIO SUPPORT ON KWAJALEIN ATOLL.",
+    "dateAdded": "2026-12-01",
+    "lastTouched": "2026-12-01"
+  },
+  {
+    "id": "EX-36f54a8898",
+    "source": "Expiring Contract",
+    "title": "Recompete: BRYTECH INC at Department of Justice (ends 2027-11-29)",
+    "prime": "BRYTECH INC",
+    "agency": "Department of Justice",
+    "subAgency": "Federal Bureau of Investigation",
+    "value": 15749999.57,
+    "awardId": "15F06727F0000041",
+    "solicitationNumber": "",
+    "naics": {
+      "code": "541512",
+      "description": "COMPUTER SYSTEMS DESIGN SERVICES"
+    },
+    "psc": {
+      "code": "7B22",
+      "description": "IT AND TELECOM - COMPUTE: SERVERS (HARDWARE AND PERPETUAL LICENSE SOFTWARE)"
+    },
+    "popStart": "2026-12-01",
+    "popEnd": "2027-11-29",
+    "posture": "Position",
+    "tier": "",
+    "lane": "",
+    "gates": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "status": "Tracking",
+    "owner": "",
+    "nextAction": "Confirm shaping window and request current contract via FOIA",
+    "nextActionDate": "",
+    "notes": "IBM",
+    "dateAdded": "2026-12-01",
+    "lastTouched": "2026-12-01"
+  }
+]
